@@ -1,0 +1,7 @@
+streamlit
+openai
+tavily-python
+firecrawl-py
+python-dotenv
+pydantic
+requests

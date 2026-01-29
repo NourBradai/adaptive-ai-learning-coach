@@ -1,0 +1,28 @@
+# Environnement virtuel
+.venv/
+venv/
+ENV/
+
+# Distribution / Installation
+dist/
+build/
+*.egg-info/
+
+# Cache et Données temporaires
+__pycache__/
+*.pyc
+.cache/
+data/user_state.json
+
+# Secrets
+.env
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
